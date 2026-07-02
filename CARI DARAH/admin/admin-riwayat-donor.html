@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <title>Kelola Riwayat Donor</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="layout-wrapper">
+<aside class="sidebar">
+  <div class="brand">🩸 Admin Cari Darah</div>
+  <nav class="nav flex-column">
+    <a class="nav-link" href="admin-dashboard.html">Dashboard</a>
+    <a class="nav-link" href="admin-pendonor.html">Data Pendonor</a>
+    <a class="nav-link" href="admin-permintaan.html">Permintaan Darah</a>
+    <a class="nav-link" href="admin-riwayat-donor.html">Riwayat Donor</a>
+    <a class="nav-link" href="admin-laporan.html">Laporan</a>
+    <a class="nav-link" href="../index.html">Kembali ke Front End</a>
+  </nav>
+</aside>
+  <main class="main-content">
+    <div class="topbar d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div>
+        <h4 class="fw-bold mb-0">Kelola Riwayat Donor</h4>
+        <small class="text-muted">Panel pengelolaan data aplikasi Cari Darah</small>
+      </div>
+      <span class="badge text-bg-danger rounded-pill px-3 py-2">Admin</span>
+    </div>
+
+    <div class="card-soft p-4 mb-4">
+      <form class="row g-3">
+        <div class="col-md-5"><input type="text" class="form-control" placeholder="Cari nama pendonor atau lokasi donor"></div>
+        <div class="col-md-3"><input type="date" class="form-control"></div>
+        <div class="col-md-2"><select class="form-select"><option>Semua</option><option>250 ml</option><option>350 ml</option><option>450 ml</option></select></div>
+        <div class="col-md-2 d-grid"><button class="btn btn-red" type="button">Filter</button></div>
+      </form>
+    </div>
+    <div class="card-soft p-3 table-responsive">
+      <table class="table table-hover mb-0">
+        <thead><tr><th>Pendonor</th><th>Tanggal Donor</th><th>Lokasi</th><th>Jumlah</th><th>Keterangan</th></tr></thead>
+        <tbody>
+          <tr><td>Ahmad Fauzi</td><td>2026-06-10</td><td>PMI Banda Aceh</td><td>350 ml</td><td>Donor rutin</td></tr>
+          <tr><td>Siti Rahmah</td><td>2026-05-01</td><td>Kampus</td><td>250 ml</td><td>Kegiatan sosial</td></tr>
+          <tr><td>Munawar Khalil</td><td>2026-04-18</td><td>PMI Aceh Besar</td><td>350 ml</td><td>Sehat</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

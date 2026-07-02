@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <title>Dashboard Pendonor</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="layout-wrapper">
+<aside class="sidebar">
+  <div class="brand">🩸 Panel Pendonor</div>
+  <nav class="nav flex-column">
+    <a class="nav-link" href="pendonor-dashboard.html">Dashboard</a>
+    <a class="nav-link" href="pendonor-profil.html">Profil Saya</a>
+    <a class="nav-link" href="pendonor-riwayat.html">Riwayat Donor</a>
+    <a class="nav-link" href="pendonor-permintaan.html">Permintaan Sesuai</a>
+    <a class="nav-link" href="../index.html">Kembali ke Front End</a>
+  </nav>
+</aside>
+  <main class="main-content">
+    <div class="topbar d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div>
+        <h4 class="fw-bold mb-0">Dashboard Pendonor</h4>
+        <small class="text-muted">Panel pendonor untuk mengelola profil dan riwayat donor</small>
+      </div>
+      <span class="badge text-bg-success rounded-pill px-3 py-2">Pendonor Aktif</span>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="col-md-4"><div class="card-soft p-4"><div class="profile-avatar mb-3">A+</div><h5 class="fw-bold">Ahmad Fauzi</h5><p class="text-muted mb-2">Banda Aceh, Aceh</p><span class="badge text-bg-success status-badge">Tersedia Donor</span></div></div>
+      <div class="col-md-8">
+        <div class="row g-4">
+          <div class="col-md-4"><div class="card stat-card p-4"><div class="icon mb-3">🩸</div><h3 class="fw-bold mb-0">7</h3><p class="text-muted mb-0">Total Donor</p></div></div>
+          <div class="col-md-4"><div class="card stat-card p-4"><div class="icon mb-3">📅</div><h3 class="fw-bold mb-0">10 Jun</h3><p class="text-muted mb-0">Donor Terakhir</p></div></div>
+          <div class="col-md-4"><div class="card stat-card p-4"><div class="icon mb-3">✅</div><h3 class="fw-bold mb-0">Layak</h3><p class="text-muted mb-0">Status Contoh</p></div></div>
+        </div>
+        <div class="alert alert-danger-subtle border-0 rounded-4 mt-4 mb-0">Update riwayat donor agar status kelayakan dan ketersediaan tetap akurat.</div>
+      </div>
+    </div>
+    <div class="card-soft p-4">
+      <h5 class="fw-bold mb-3">Permintaan Darah yang Relevan</h5>
+      <div class="table-responsive">
+        <table class="table table-hover mb-0">
+          <thead><tr><th>Pasien</th><th>Golongan</th><th>Rumah Sakit</th><th>Urgensi</th><th>Kontak</th></tr></thead>
+          <tbody>
+            <tr><td>Nuraini</td><td>A+</td><td>RS Meuraxa</td><td><span class="badge text-bg-warning">Mendesak</span></td><td>0812-2222-3333</td></tr>
+            <tr><td>Rizki</td><td>A+</td><td>RSUDZA</td><td><span class="badge text-bg-danger">Sangat Mendesak</span></td><td>0813-4444-5555</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
